@@ -43,7 +43,6 @@ header button{width:auto}
 
 <div id="message" class="card hidden"></div>
 
-<!-- LOGIN / SIGNUP -->
 <section id="authSection">
   <div class="card">
     <h2>Login</h2>
@@ -62,7 +61,6 @@ header button{width:auto}
   </div>
 </section>
 
-<!-- USER DASHBOARD -->
 <section id="appSection" class="hidden">
   <div class="card">
     <h2>Welcome, <span id="userName">User</span> 👋</h2>
@@ -127,7 +125,6 @@ header button{width:auto}
   </div>
 </section>
 
-<!-- ADMIN PANEL -->
 <section id="adminSection" class="hidden">
   <div class="card">
     <h2>🛡️ Admin Panel</h2>
@@ -184,6 +181,7 @@ document.addEventListener("click", function(event) {
   }
 }, true);
 </script>
+
 <script type="module">
 import {initializeApp} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
 
@@ -218,7 +216,7 @@ const firebaseConfig = {
   projectId: "mihir-task-earning",
   storageBucket: "mihir-task-earning.firebasestorage.app",
   messagingSenderId: "380488765803",
-  appId: "1:380488765803:web:5f26aa42d4141bc2713c2e",
+  appId: "1:380488765803:web:b8ebe02a8bdc6ac1713c2e",
   measurementId: "G-8ST41SMS2K"
 };
 
@@ -737,7 +735,7 @@ async function loadAdminData(){
     });
 
     $("adminWithdrawals").innerHTML =
-      withdrawalsHTML || "कोई Withdrawal Request नहीं है।";
+      withdrawalsHTML || "कोई Withdrawal Request नहीं मिली।";
 
   }catch(error){
     showMessage("Admin Error: "+firebaseError(error),true);
